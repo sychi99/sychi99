@@ -4,9 +4,9 @@
 
 I build full-stack web applications, real-time SaaS platforms, automation services, and lightweight self-hosted infrastructure — end to end, from PRD and database schema to Docker and Linux VPS / Vercel deployment.
 
-- 🌐 **Portfolio & Live Demo Hub:** [archiella-proxy.vercel.app](https://archiella-proxy.vercel.app/) *(Rust Axum + Tokio backend running at ~4.5 MB RAM)*
+- 🌐 **Portfolio & Live Demo Hub:** [archiella.is-a.dev](https://archiella.is-a.dev/) *(Rust Axum + Tokio backend running at ~4.5 MB RAM)*
 - 💼 **LinkedIn:** [linkedin.com/in/abdulmuhaiminulqudus](https://www.linkedin.com/in/abdulmuhaiminulqudus/)
-- 📄 **Resume / CV:** [archiella-proxy.vercel.app/resume](https://archiella-proxy.vercel.app/resume)
+- 📄 **Resume / CV:** [archiella.is-a.dev/resume](https://archiella.is-a.dev/resume)
 - 📫 **Contact:** [abdulmuhaiminqudus@gmail.com](mailto:abdulmuhaiminqudus@gmail.com) · [Telegram](https://t.me/Archiellazt)
 
 ---
@@ -17,7 +17,7 @@ I build full-stack web applications, real-time SaaS platforms, automation servic
 | :--- | :--- | :--- | :--- |
 | **[ArchieClean](https://github.com/sychi99/ArchieClean)** | Full-stack Laundry SaaS with multi-item POS, QR & WhatsApp receipt sharing, login-free `/track`, HttpOnly JWT + RBAC, and Excel/PDF exports | `Next.js 15` `TypeScript` `Prisma` `PostgreSQL` `Tailwind v4` | [Live Demo](https://archie-clean.vercel.app/) |
 | **[ArchieOrbit](https://github.com/sychi99/ArchieOrbit)** | All-in-one monorepo project management platform (`apps/web`, `apps/api`, `packages/shared`) with real-time sync & full PRD/API docs | `Next.js` `NestJS` `TypeScript` `PostgreSQL` `Redis` `Socket.IO` | [Repository](https://github.com/sychi99/ArchieOrbit) |
-| **[CUT & PASTE Hub](https://github.com/sychi99/Archiella-Portofolio)** | Self-hosted interactive portfolio & live demo hub migrated from pure Node.js to Rust (Axum + Tokio) with live VPS telemetry | `Rust` `Axum` `Tokio` `JavaScript` `Linux VPS` | [Live Hub](https://archiella-proxy.vercel.app/) |
+| **[CUT & PASTE Hub](https://github.com/sychi99/Archiella-Portofolio)** | Self-hosted interactive portfolio & live demo hub migrated from pure Node.js to Rust (Axum + Tokio) with live VPS telemetry | `Rust` `Axum` `Tokio` `JavaScript` `Linux VPS` | [Live Hub](https://archiella.is-a.dev/) |
 | **[Dashboard-Dasis](https://github.com/sychi99/Dashboard-Dasis)** | Zero-dependency (`0 npm install`) student analytics dashboard supporting Google Apps Script, Node.js + `node:sqlite` (RBAC/CSV), and Static HTML | `JavaScript` `Node.js` `SQLite` `Google Apps Script` | [Repository](https://github.com/sychi99/Dashboard-Dasis) |
 | **[MeoWallet](https://github.com/sychi99/MeoWallet)** | Personal finance tracker integrated with Discord (`discord.js v14` slash/prefix/natural parser) + Express API & React Dashboard | `TypeScript` `Discord.js` `Express` `React` `SQLite` | [Repository](https://github.com/sychi99/MeoWallet) |
 | **[WhatsApp-Service](https://github.com/sychi99/WhatsApp-Service)** | Dockerized self-hosted Baileys WhatsApp REST API for multi-format messaging, View Once support & automated Sticker Converter Bot | `TypeScript` `Baileys` `REST API` `Docker` | [Repository](https://github.com/sychi99/WhatsApp-Service) |
